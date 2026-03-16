@@ -1,0 +1,40 @@
+{
+  "id": "client1",
+  "name": "Client One",
+  "logo": "/clients/client1/logo.png",
+  "theme": {
+    "primary": "#1976d2",
+    "secondary": "#9c27b0"
+  },
+   "assets": {
+    "logo": "/clients/client1/logo.png",
+    "favicon": "/clients/client1/favicon.ico"
+  },
+  "typography": {
+    "fontFamily": "Roboto"
+  },
+  "apiBaseUrl": "https://api.client1.com",
+  "features": {
+    "trading": {
+      "enabled": true
+    },
+
+    "portfolio": {
+      "enabled": true
+    },
+
+    "analytics": {
+      "enabled": false
+    },
+
+    "advancedCharts": {
+      "enabled": true,
+      "beta": true
+    },
+
+    "algoTrading": {
+      "enabled": true,
+      "roles": ["admin", "trader"]
+    }
+  }
+}

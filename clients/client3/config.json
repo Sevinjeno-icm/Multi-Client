@@ -1,0 +1,40 @@
+{
+  "id": "client3",
+  "name": "Client Three",
+  "logo": "/clients/client3/logo.png",
+  "theme": {
+    "primary": "#d32f2f",
+    "secondary": "#7b1fa2"
+  },
+  "typography": {
+    "fontFamily": "Inter"
+  },
+   "assets": {
+    "logo": "/clients/client3/logo.png",
+    "favicon": "/clients/client3/favicon.ico"
+  },
+  "apiBaseUrl": "https://api.client3.com",
+ "features": {
+    "trading": {
+      "enabled": true
+    },
+
+    "portfolio": {
+      "enabled": false
+    },
+
+    "analytics": {
+      "enabled": true
+    },
+
+    "advancedCharts": {
+      "enabled": true,
+      "beta": false
+    },
+
+    "algoTrading": {
+      "enabled": true,
+      "roles": ["admin", "trader"]
+    }
+  }
+}

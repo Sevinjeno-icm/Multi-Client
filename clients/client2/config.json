@@ -1,0 +1,39 @@
+{
+  "id": "client2",
+  "name": "Client Two",
+  "logo": "/clients/client2/logo.png",
+  "theme": {
+    "primary": "#2e7d32",
+    "secondary": "#ff9800"
+  },
+   "assets": {
+    "logo": "/clients/client2/logo.png",
+    "favicon": "/clients/client2/favicon.ico"
+  },
+  "typography": {
+    "fontFamily": "Arial"
+  },
+  "apiBaseUrl": "https://api.client2.com",
+ "features": {
+    "trading": {
+      "enabled": false    },
+
+    "portfolio": {
+      "enabled": true
+    },
+
+    "analytics": {
+      "enabled": true
+    },
+
+    "advancedCharts": {
+      "enabled": false,
+      "beta": true
+    },
+
+    "algoTrading": {
+      "enabled": true,
+      "roles": ["admin", "trader"]
+    }
+  }
+}
