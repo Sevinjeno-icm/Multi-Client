@@ -1,0 +1,32 @@
+name: Build Multi Client App
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        client: [default, client1, client2, client3]
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: Load Environment File
+        run: cp .env.${{ matrix.client }} .env.local
+
+      - name: Build Next.js App
+        run: npm run build
